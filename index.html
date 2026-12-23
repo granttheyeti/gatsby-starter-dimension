@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sites · Grant the Yeti</title>
+    <title>Yeti Projects</title>
     <meta
       name="description"
-      content="A catalog of custom websites by Grant the Yeti."
+      content="Custom websites by Grant the Yeti."
     />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -33,34 +33,7 @@
         </p>
       </section>
 
-      <section class="toolbar" aria-label="Find a site">
-        <label class="search">
-          <span class="sr-only">Search sites</span>
-          <input
-            id="search"
-            type="search"
-            placeholder="Search sites"
-            autocomplete="off"
-          />
-        </label>
-        <div class="filters" id="filters" role="tablist" aria-label="Categories">
-          <button type="button" class="chip is-active" data-filter="all" role="tab" aria-selected="true">
-            All
-          </button>
-          <button type="button" class="chip" data-filter="Study" role="tab" aria-selected="false">
-            Study
-          </button>
-          <button type="button" class="chip" data-filter="Sports" role="tab" aria-selected="false">
-            Sports
-          </button>
-          <button type="button" class="chip" data-filter="Tools" role="tab" aria-selected="false">
-            Tools
-          </button>
-        </div>
-      </section>
-
-      <section id="catalog" class="catalog" aria-live="polite"></section>
-      <p class="empty" id="empty" hidden>No sites match that search.</p>
+      <section id="catalog" class="catalog"></section>
     </main>
 
     <footer class="foot">

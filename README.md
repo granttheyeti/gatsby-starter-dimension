@@ -1,10 +1,10 @@
-# Sites
+# Yeti Projects
 
-A catalog of custom websites. This replaces the old Gatsby links page.
+A simple catalog of custom websites.
 
 ## Sites included
 
-- [The Notes Project](https://notes-project-sable.vercel.app) (private Vercel deployment)
+- [The Notes Project](https://notes-project-sable.vercel.app)
 - [NBA Playoff Pool](https://yeti-nba.vercel.app)
 - [Bark Machine](https://barkmachine.vercel.app)
 - [Scurfer](https://scurfer.vercel.app)
@@ -19,7 +19,3 @@ python3 -m http.server 8000
 ```
 
 Then open [http://localhost:8000](http://localhost:8000).
-
-## Deploy
-
-This is a static site. On Vercel, use Framework Preset **Other**, with no build command.
