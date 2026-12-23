@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sites · Grant the Yeti</title>
+    <meta
+      name="description"
+      content="A catalog of custom websites by Grant the Yeti."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#catalog">Skip to sites</a>
+    <header class="top">
+      <p class="mark">Grant the Yeti</p>
+      <p class="count" id="site-count">5 sites</p>
+    </header>
+
+    <main>
+      <section class="intro">
+        <p class="kicker">Studio index</p>
+        <h1>Sites</h1>
+        <p class="lede">
+          Custom websites I’ve built. Open one to jump straight in.
+        </p>
+      </section>
+
+      <section class="toolbar" aria-label="Find a site">
+        <label class="search">
+          <span class="sr-only">Search sites</span>
+          <input
+            id="search"
+            type="search"
+            placeholder="Search sites"
+            autocomplete="off"
+          />
+        </label>
+        <div class="filters" id="filters" role="tablist" aria-label="Categories">
+          <button type="button" class="chip is-active" data-filter="all" role="tab" aria-selected="true">
+            All
+          </button>
+          <button type="button" class="chip" data-filter="Study" role="tab" aria-selected="false">
+            Study
+          </button>
+          <button type="button" class="chip" data-filter="Sports" role="tab" aria-selected="false">
+            Sports
+          </button>
+          <button type="button" class="chip" data-filter="Tools" role="tab" aria-selected="false">
+            Tools
+          </button>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog" aria-live="polite"></section>
+      <p class="empty" id="empty" hidden>No sites match that search.</p>
+    </main>
+
+    <footer class="foot">
+      <a href="https://github.com/granttheyeti">GitHub</a>
+      <a href="https://granttheyeti.medium.com/">Writing</a>
+    </footer>
+
+    <script src="sites.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
