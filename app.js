@@ -1,5 +1,4 @@
 const catalog = document.getElementById("catalog");
-const count = document.getElementById("site-count");
 
 function card(site, index) {
   const link = document.createElement("a");
@@ -34,4 +33,3 @@ function card(site, index) {
 }
 
 catalog.replaceChildren(...window.SITES.map((site, index) => card(site, index)));
-count.textContent = `${window.SITES.length} sites`;
