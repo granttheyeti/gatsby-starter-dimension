@@ -95,9 +95,13 @@ main,
   text-decoration: none;
 }
 
-.card:hover .title,
-.card:focus-visible .title {
+a.card:hover .title,
+a.card:focus-visible .title {
   color: var(--brass);
+}
+
+.card-static {
+  cursor: default;
 }
 
 .preview {
@@ -105,6 +109,18 @@ main,
   aspect-ratio: 16 / 10;
   overflow: hidden;
   background: #0b0a09;
+}
+
+.preview-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-placeholder {
+  color: var(--muted);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
 }
 
 .preview img {
@@ -121,11 +137,28 @@ main,
   padding: 0.75rem 0.85rem 0.85rem;
 }
 
+.card-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.55rem;
+}
+
 .title {
+  min-width: 0;
   font-family: var(--serif);
   font-size: 1.2rem;
   font-weight: 500;
   letter-spacing: -0.03em;
+}
+
+.status {
+  flex: 0 0 auto;
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .foot a:hover {

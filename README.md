@@ -1,16 +1,30 @@
 # Yeti Projects
 
-A simple catalog of custom websites.
+A catalog of custom projects by Grant the Yeti. The GitHub repository is still named `gatsby-starter-dimension`; this README is the source of truth for what the project is.
 
-## Sites included
+## Projects
 
-- [The Notes Project](https://notes-project-sable.vercel.app)
-- [NBA Playoff Pool](https://yeti-nba.vercel.app)
-- [Bark Machine](https://barkmachine.vercel.app)
-- [Scurfer](https://scurfer.vercel.app)
-- [Yeti EMDR](https://granttheyeti.github.io/yemdr2/)
+| Project | Status | Link |
+| --- | --- | --- |
+| The Notes Project | Used by me | https://notes-project-sable.vercel.app |
+| NBA Playoff Pool | In production | https://yeti-nba.vercel.app |
+| Bark Machine | In development | https://barkmachine.vercel.app |
+| Scurfer | In development | https://scurfer.vercel.app |
+| Yeti EMDR | MVP | https://granttheyeti.github.io/yemdr2/ |
+| Pocket Stats | In development | Android + Wear OS, no public link yet |
+| Pocket Stats iOS | In development | Apple Watch, no public link yet |
 
-Edit `sites.js` to add or change a site. Drop a homepage screenshot in `previews/`.
+## Statuses
+
+- **Brainstorming** — idea, not being built yet
+- **In development** — actively being built
+- **MVP** — usable, still rough
+- **Used by me** — I use it; not offered more widely
+- **In production** — other people can use it too
+
+## Add or change a project
+
+Edit `sites.js`. Every project needs `name` and `status`. Add `url`, `host`, and `preview` when they exist. Drop a screenshot in `previews/` for projects that have one.
 
 ## Local preview
 
