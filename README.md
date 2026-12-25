@@ -13,7 +13,7 @@ A catalog of custom projects by Grant the Yeti. The GitHub repository is still n
 | Yeti EMDR | MVP | https://granttheyeti.github.io/yemdr2/ |
 | Pocket Stats | In development | Android + Wear OS, no public link yet |
 | Pocket Stats iOS | In development | Apple Watch, no public link yet |
-| Warehouse Racers | In development | No public link yet |
+| Warehouse Racers | In development | https://warehouse-racers.vercel.app |
 | Learn to Write | Used by me | https://learn-to-write-yeti.vercel.app |
 
 ## Statuses
