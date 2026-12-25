@@ -46,7 +46,9 @@ window.SITES = [
   },
   {
     name: "Warehouse Racers",
-    host: "No public link yet",
+    url: "https://warehouse-racers.vercel.app",
+    host: "warehouse-racers.vercel.app",
+    preview: "previews/warehouse-racers.jpg",
     status: "In development",
   },
   {
