@@ -35,3 +35,7 @@ python3 -m http.server 8000
 ```
 
 Then open [http://localhost:8000](http://localhost:8000).
+
+## Podcast
+
+The footer links to [The Yeti Version on Spotify](https://open.spotify.com/show/0jTTHHXiURKTOOILcUXycC), so the newest episode stays available from the show page.
