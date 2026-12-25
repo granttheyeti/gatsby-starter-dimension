@@ -38,4 +38,4 @@ Then open [http://localhost:8000](http://localhost:8000).
 
 ## Podcast
 
-The footer links to the latest episode of The Yeti Version: [Psalm 3 - A Man on the Run](https://open.spotify.com/episode/2ro79fUlm7NAqgUOXLATpr). The show page is [The Yeti Version on Spotify](https://open.spotify.com/show/0jTTHHXiURKTOOILcUXycC).
+The footer links to [The Yeti Version on Spotify](https://open.spotify.com/show/0jTTHHXiURKTOOILcUXycC), so the newest episode stays available from the show page.
