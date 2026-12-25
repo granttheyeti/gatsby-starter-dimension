@@ -44,4 +44,16 @@ window.SITES = [
     host: "Apple Watch",
     status: "In development",
   },
+  {
+    name: "Warehouse Racers",
+    host: "No public link yet",
+    status: "In development",
+  },
+  {
+    name: "Learn to Write",
+    url: "https://learn-to-write-yeti.vercel.app",
+    host: "learn-to-write-yeti.vercel.app",
+    preview: "previews/learn-to-write.jpg",
+    status: "Used by me",
+  },
 ];
