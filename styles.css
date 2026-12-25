@@ -172,6 +172,7 @@ a.card:focus-visible .title {
 
 .foot {
   display: flex;
+  flex-wrap: wrap;
   gap: 1.2rem;
   padding: 0 0 2rem;
   color: var(--muted);
